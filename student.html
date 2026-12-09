@@ -454,6 +454,8 @@
       }
 
       @media (max-width: 760px) {
+        /* 모바일에서 장식용 이모지가 본문에 겹치거나 잘리지 않도록 숨김 */
+        .app::after { content: none; display: none; }
         body { padding: 14px; }
         .app { padding: 16px 14px 22px; border-radius: 20px; }
         .media-area, .result-content { grid-template-columns: 1fr; }
